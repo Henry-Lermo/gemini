@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ConectaEmpleo - Profesionales</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="app-header">
+    <div class="header-container">
+      <div class="logo">
+        <span class="logo-conecta">Conecta</span><span class="logo-empleo">Empleo</span>
+      </div>
+      <nav class="nav-tabs" aria-label="Navegación principal">
+        <a href="index.html" class="tab-btn">1 · Estudiantes</a>
+        <a href="profesionales.html" class="tab-btn active">2 · Profesionales</a>
+        <a href="accesible.html" class="tab-btn">3 · Accesible</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <section id="screen-2" class="screen active">
+      <div class="desktop-container">
+        <h1 class="screen-title">Explorar y comparar oportunidades</h1>
+
+        <div class="grid-2-col">
+          <!-- Columna Izquierda -->
+          <div class="col-left">
+            <div class="card">
+              <h2 class="card-title mb-4">Mis preferencias</h2>
+              
+              <div class="form-group">
+                <label class="form-label">Sector actual</label>
+                <div class="select-wrapper">
+                  <select class="form-select">
+                    <option>Banca y finanzas</option>
+                    <option>Tecnología</option>
+                    <option>Seguros</option>
+                    <option>Consultoría</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Modalidad</label>
+                <div class="select-wrapper">
+                  <select class="form-select">
+                    <option>Remoto o híbrido</option>
+                    <option>Solo remoto</option>
+                    <option>Presencial</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <div class="slider-header">
+                  <span class="form-label">Sueldo mínimo: <strong class="salary-val">S/ 6,000</strong></span>
+                </div>
+                <div class="range-slider-container">
+                  <input type="range" class="custom-range" min="2000" max="15000" step="500" value="6000">
+                  <div class="slider-track-fill" style="width: 31%;"></div>
+                </div>
+              </div>
+
+              <div class="cv-privacy-text">
+                🔒 Tu CV es privado hasta que decidas postular.
+              </div>
+            </div>
+
+            <!-- Sectores compatibles -->
+            <div class="card card-dashed mt-4 card-compatibilidad">
+              <div class="badge-ia">IA · SIMULACIÓN</div>
+              <h2 class="card-title mt-2 mb-3">Sectores compatibles</h2>
+
+              <ul class="compat-list">
+                <li class="compat-item">
+                  <span class="compat-name">Tecnología (Producto)</span>
+                  <span class="compat-pct badge-compat-high">82%</span>
+                </li>
+                <li class="compat-item">
+                  <span class="compat-name">Seguros</span>
+                  <span class="compat-pct badge-compat-med">74%</span>
+                </li>
+                <li class="compat-item">
+                  <span class="compat-name">Consultoría</span>
+                  <span class="compat-pct badge-compat-low">61%</span>
+                </li>
+              </ul>
+
+              <div class="action-row mt-4">
+                <button class="btn btn-outline btn-half">Ver por qué</button>
+                <button class="btn btn-outline btn-half">Ocultar sugerencias</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Columna Derecha -->
+          <div class="col-right">
+            <div class="card card-table">
+              <div class="table-header-row">
+                <h2 class="card-title">Comparador (3 ofertas)</h2>
+                <span class="badge badge-tag">Seleccionadas desde “Guardados”</span>
+              </div>
+
+              <div class="table-responsive">
+                <table class="comparison-table">
+                  <thead>
+                    <tr>
+                      <th>Criterio</th>
+                      <th>Analista Sr. ·<br>FinTech Sol</th>
+                      <th class="highlighted-col">Product Owner · Nexo Tech ★</th>
+                      <th>Jefe de Riesgos · Seguros Pacífico</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="row-label">Sueldo</td>
+                      <td>S/ 7,500</td>
+                      <td class="highlighted-col bold-val">S/ 9,000</td>
+                      <td>S/ 8,200</td>
+                    </tr>
+                    <tr>
+                      <td class="row-label">Modalidad</td>
+                      <td>Híbrido</td>
+                      <td class="highlighted-col">Remoto</td>
+                      <td>Presencial</td>
+                    </tr>
+                    <tr>
+                      <td class="row-label">Ubicación</td>
+                      <td>Miraflores</td>
+                      <td class="highlighted-col">Cualquiera</td>
+                      <td>San Isidro</td>
+                    </tr>
+                    <tr>
+                      <td class="row-label">Beneficios</td>
+                      <td>EPS, bono</td>
+                      <td class="highlighted-col">EPS, bono, capacitación</td>
+                      <td>EPS</td>
+                    </tr>
+                    <tr>
+                      <td class="row-label">Crecimiento</td>
+                      <td>Medio</td>
+                      <td class="highlighted-col">Alto</td>
+                      <td>Medio</td>
+                    </tr>
+                    <tr>
+                      <td class="row-label">Fecha límite</td>
+                      <td>12 dic</td>
+                      <td class="highlighted-col">15 dic</td>
+                      <td>18 dic</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Requisitos -->
+            <div class="card mt-4">
+              <h2 class="card-title mb-4">Requisitos – Product Owner · Nexo Tech</h2>
+              
+              <ul class="requirements-list">
+                <li class="req-item success">
+                  <span class="req-icon">✓</span>
+                  <div>
+                    <strong>3+ años de experiencia</strong> <span class="req-sub">(cumples: 6)</span>
+                  </div>
+                </li>
+                <li class="req-item success">
+                  <span class="req-icon">✓</span>
+                  <div>
+                    <strong>Inglés intermedio</strong>
+                  </div>
+                </li>
+                <li class="req-item danger">
+                  <span class="req-icon">✖</span>
+                  <div>
+                    <strong class="text-danger">Indispensable:</strong> certificación Scrum <span class="req-sub">(no cumples)</span> 
+                    <a href="#" class="inline-link">Ver cómo obtenerla</a>
+                  </div>
+                </li>
+              </ul>
+
+              <div class="alert-banner warning mt-4">
+                Verificado antes de postular: te faltaría 1 requisito indispensable
+              </div>
+
+              <div class="action-row mt-4">
+                <button class="btn btn-solid-orange btn-apply-wide">Postular de todos modos</button>
+                <button class="btn btn-outline btn-save-cap">Guardar y capacitarme</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast">Mensaje guardado con éxito</div>
+
+  <script src="script.js"></script>
+</body>
+</html>

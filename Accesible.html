@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ConectaEmpleo - Accesible</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="app-header">
+    <div class="header-container">
+      <div class="logo">
+        <span class="logo-conecta">Conecta</span><span class="logo-empleo">Empleo</span>
+      </div>
+      <nav class="nav-tabs" aria-label="Navegación principal">
+        <a href="index.html" class="tab-btn">1 · Estudiantes</a>
+        <a href="profesionales.html" class="tab-btn">2 · Profesionales</a>
+        <a href="accesible.html" class="tab-btn active">3 · Accesible</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <section id="screen-3" class="screen active">
+      <div class="desktop-container">
+        <!-- Barra de Accesibilidad -->
+        <div class="accessibility-bar">
+          <div class="acc-left">
+            <button class="btn-acc" id="btn-font-decrease" title="Disminuir tamaño de letra">A–</button>
+            <button class="btn-acc" id="btn-font-increase" title="Aumentar tamaño de letra">A+</button>
+            <button class="btn-acc btn-contrast" id="btn-toggle-contrast">
+              <span class="contrast-icon">◂</span> Alto contraste
+            </button>
+            <button class="btn-acc btn-speak" id="btn-speak">
+              <span class="speak-icon">🗣</span> Hablar
+            </button>
+          </div>
+          <div class="acc-right">
+            <label class="checkbox-container">
+              <input type="checkbox" id="chk-clear-lang">
+              <span class="checkmark"></span>
+              Lenguaje claro
+            </label>
+          </div>
+        </div>
+
+        <h1 class="screen-title mt-4">Mis postulaciones</h1>
+
+        <!-- Aviso de confirmación -->
+        <div class="alert-banner success-box mb-4">
+          <span class="alert-check">✓</span>
+          <div class="alert-content">
+            Tu postulación a <strong>Asistente Administrativo – Clínica Vida</strong> fue registrada. Código: <strong>#0021</strong>. No necesitas enviarla otra vez.
+          </div>
+        </div>
+
+        <div class="grid-2-col">
+          <!-- Columna Izquierda: Pasos -->
+          <div class="col-left">
+            <div class="card h-100 flex-column-between">
+              <div>
+                <h2 class="card-title mb-4">Pasos de una postulación</h2>
+                <ol class="steps-list">
+                  <li class="step-item done">1. Datos básicos</li>
+                  <li class="step-item done">2. Subir CV</li>
+                  <li class="step-item active">3. Confirmar</li>
+                </ol>
+              </div>
+              <div class="steps-footer mt-auto">
+                <div class="progress-bar-thick"></div>
+                <div class="step-meta mt-3">
+                  Paso 3 de 3 · <span class="lock-icon">🔒</span> Ver quién puede ver mis datos
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Columna Derecha: Estado y Ayuda -->
+          <div class="col-right">
+            <div class="card mb-4">
+              <h2 class="card-title mb-4">Estado: Clínica Vida</h2>
+              
+              <div class="timeline">
+                <div class="timeline-item done">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-content">
+                    <h3 class="timeline-title">Postulación enviada</h3>
+                    <span class="timeline-date">5 dic</span>
+                  </div>
+                </div>
+                <div class="timeline-item done">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-content">
+                    <h3 class="timeline-title">CV revisado</h3>
+                    <span class="timeline-date">6 dic</span>
+                  </div>
+                </div>
+                <div class="timeline-item active-step">
+                  <div class="timeline-dot orange"></div>
+                  <div class="timeline-content">
+                    <h3 class="timeline-title">Entrevista programada</h3>
+                    <span class="timeline-date">10 dic, 10:00 a. m. · te avisaremos por SMS</span>
+                  </div>
+                </div>
+                <div class="timeline-item pending">
+                  <div class="timeline-dot empty"></div>
+                  <div class="timeline-content">
+                    <h3 class="timeline-title">Resultado</h3>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ayuda de lectura -->
+            <div class="card card-dashed card-reading-help">
+              <div class="badge-ia">IA · SIMULACIÓN</div>
+              <h2 class="card-title mt-2 mb-3">Ayuda de lectura</h2>
+
+              <div class="help-box">
+                <p class="help-text">
+                  Requisito de la oferta: <strong>Dominio de ofimática a nivel usuario.</strong>
+                </p>
+                <p class="help-text mt-3">
+                  Categoría: <strong>Soporte administrativo (back office).</strong>
+                </p>
+              </div>
+
+              <div class="action-row mt-4">
+                <button class="btn btn-outline btn-half">Ver texto original</button>
+                <button class="btn btn-outline btn-half btn-deactivate">Desactivar ayuda</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast">Mensaje guardado con éxito</div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ConectaEmpleo - Estudiantes</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="app-header">
+    <div class="header-container">
+      <div class="logo">
+        <span class="logo-conecta">Conecta</span><span class="logo-empleo">Empleo</span>
+      </div>
+      <nav class="nav-tabs" aria-label="Navegación principal">
+        <a href="index.html" class="tab-btn active">1 · Estudiantes</a>
+        <a href="profesionales.html" class="tab-btn">2 · Profesionales</a>
+        <a href="accesible.html" class="tab-btn">3 · Accesible</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <section id="screen-1" class="screen active">
+      <div class="mobile-frame">
+        <div class="screen-content">
+          <h1 class="screen-title welcome-title">Hola, Ana <span class="wave-emoji">👋</span></h1>
+
+          <!-- Perfil único Card -->
+          <div class="card card-perfil">
+            <div class="card-header-row">
+              <h2 class="card-title">Perfil único</h2>
+              <span class="badge badge-green">80% completo</span>
+            </div>
+            <div class="progress-container">
+              <div class="progress-bar" style="width: 80%;"></div>
+            </div>
+            <p class="card-text text-muted">
+              Tus datos se reutilizan al postular: no los escribes de nuevo. 
+              <span class="lock-icon">🔒</span> Solo las empresas a las que postulas ven tu CV.
+            </p>
+            <button class="btn btn-outline btn-full">Completar con mi CV</button>
+          </div>
+
+          <!-- Ruta de aprendizaje (IA · Simulación) -->
+          <div class="card card-dashed card-learning">
+            <div class="badge-ia">IA · SIMULACIÓN</div>
+            <h2 class="card-title mt-2">Tu ruta de aprendizaje sugerida</h2>
+            <p class="learning-text">
+              Para <strong>Analista de datos Jr.</strong> te faltan: <strong>SQL básico</strong> y <strong>Excel avanzado</strong>.
+            </p>
+            <div class="learning-actions">
+              <button class="btn btn-outline btn-full">¿Por qué me lo recomiendan?</button>
+              <div class="action-row">
+                <button class="btn btn-solid-orange btn-half">Ver cursos</button>
+                <button class="btn btn-outline btn-half">Editar criterios</button>
+              </div>
+              <button class="btn btn-outline btn-full">No me interesa</button>
+            </div>
+          </div>
+
+          <!-- Mis oportunidades guardadas -->
+          <div class="card card-saved">
+            <h2 class="card-title section-heading">Mis oportunidades guardadas</h2>
+
+            <div class="job-item">
+              <div class="job-header">
+                <h3 class="job-title">Practicante de Datos – Banco Andino</h3>
+                <span class="badge badge-peach">Vence en 2 días</span>
+              </div>
+              <div class="job-meta">
+                <span>Remoto</span>
+                <span class="dot">·</span>
+                <span>S/ 1,500</span>
+                <span class="dot">·</span>
+                <span class="icon-text">⏰ Recordatorio activo</span>
+              </div>
+              <button class="btn btn-solid-orange btn-full btn-apply">Postular con mi perfil</button>
+            </div>
+
+            <hr class="divider">
+
+            <div class="job-item">
+              <div class="job-header">
+                <h3 class="job-title">Asistente BI – Retail Perú</h3>
+                <span class="badge badge-light-blue">Vence 20 dic</span>
+              </div>
+              <div class="job-meta">
+                <span>Híbrido</span>
+                <span class="dot">·</span>
+                <span>S/ 2,000</span>
+                <span class="dot">·</span>
+                <span class="icon-text">⏰ Recordarme 3 días antes</span>
+              </div>
+            </div>
+
+            <hr class="divider">
+
+            <div class="job-item">
+              <div class="job-header">
+                <h3 class="job-title">Trainee Logística – Puerto Sur</h3>
+                <span class="badge badge-success-light">Postulado ✓</span>
+              </div>
+              <div class="job-meta">
+                <span class="status-text">Estado: En revisión</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Navegación inferior móvil -->
+        <nav class="bottom-nav">
+          <a href="index.html" class="nav-item active">
+            <span class="nav-icon">🏠</span>
+            <span class="nav-label">Inicio</span>
+          </a>
+          <a href="profesionales.html" class="nav-item">
+            <span class="nav-icon">🔍</span>
+            <span class="nav-label">Comparar</span>
+          </a>
+          <a href="accesible.html" class="nav-item">
+            <span class="nav-icon">📋</span>
+            <span class="nav-label">Postulaciones</span>
+          </a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast">Mensaje guardado con éxito</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
